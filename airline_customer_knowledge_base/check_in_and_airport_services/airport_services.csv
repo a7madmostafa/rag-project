@@ -1,0 +1,4 @@
+ticket_class,check_in,lounge_access,priority_boarding
+Economy,Online,No,No
+Business,Online + Counter,Yes,Yes
+First,All Options,Premium Lounge,Fast Track

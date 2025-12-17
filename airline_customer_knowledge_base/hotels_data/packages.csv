@@ -1,0 +1,3 @@
+package_name,included_services,eligible_hotels
+VistaSaver,Flight + Hotel,Standard partner hotels
+VistaComfort,Flight + Hotel + Transfer,Premium partner hotels
